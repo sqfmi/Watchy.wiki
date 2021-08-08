@@ -30,7 +30,7 @@ bool syncTime() {
     return false;
   }
   sntp_set_time_sync_notification_cb(timeSyncCallback);
-  configTzTime(timezone, ntpServer);
+  configTzTime("UTC0", ntpServer);
   uint32_t timeout = millis() + 5000;  // 5 sec timeout
   bool retVal = false;
   while (millis() < timeout) {
