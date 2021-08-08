@@ -1,5 +1,5 @@
 Welcome to the Watchy wiki!
 
 * [[Timezones, NTP, and time]]
-* [[Alternate Frameworks]]
+* [[Alternate Frameworks and Projects]]
 * [[Locations]]
