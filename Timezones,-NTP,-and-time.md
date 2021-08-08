@@ -11,15 +11,18 @@ You will probably want to synchronize your Watchy with an accurate time source. 
 A simple synchronous method for setting your Watchy's time from NTP is:
 
 ```c++
+#include <Wifi.h>
+#include "time.h"
+
 void timeSyncCallback(struct timeval *tv) {
-  Watchy::RTC.set(tv->tv_sec);  // set RTC
+  RTC.set(tv->tv_sec);  // set RTC
   setTime(tv->tv_sec);          // set system time (optional)
   settimeofday(tv, nullptr);    // set posix time (optional)
   sntp_set_sync_status(SNTP_SYNC_STATUS_COMPLETED);
 }
 
 bool syncTime() {
-  if (!Watchy::connectWiFi()) {
+  if (!connectWiFi()) {
     return false;
   }
   if (sntp_get_sync_status() != SNTP_SYNC_STATUS_RESET) {
