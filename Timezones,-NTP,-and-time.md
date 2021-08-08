@@ -4,6 +4,10 @@
 
 The RTC in Watchy doesn't know anything about timezones. You can set it to your local time, like the default `Watchy.cpp` does, but that doesn't handle daylight savings time well. To adjust for daylight savings time, that means something has to set the RTC to the new time when the time changes. Until you do, your Watchy will have the wrong time. This may not be a big issue for you, but if it is, read on.
 
+## Localtime
+
+The `localtime` function knows how to convert UTC to your local time, using timezone rules to know when DST starts and ends. It uses the `TZ` environment variable and the `tzset()` function. This is explained in the [Espressif documentation for timezones](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/system_time.html#timezones). To use this, you set the RTC to UTC, and convert UTC to your local time using `localtime` or `localtime_r` whenever you need it.
+
 # NTP
 
 You will probably want to synchronize your Watchy with an accurate time source. The most common method is to use the Network Time Protocol - NTP.  [The ESP documentation for SNTP](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/system_time.html#sntp-time-synchronization) is oriented towards ESP-IDF users, and is not so Arduino friendly.
@@ -47,10 +51,6 @@ bool syncTime() {
 ```
 
 # Time
-
-## Localtime
-
-The `localtime` function knows how to convert UTC to your local time, using timezone rules to know when DST starts and ends. It uses the `TZ` environment variable and the `tzset()` function. This is explained in the [Espressif documentation for timezones](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/system_time.html#timezones). To use this, you set the RTC to UTC, and convert UTC to your local time using `localtime` or `localtime_r` whenever you need it.
 
 ## System time
 
