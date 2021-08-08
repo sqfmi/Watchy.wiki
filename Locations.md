@@ -8,7 +8,7 @@ The weather provider that the default Watchy sketch uses, OpenWeather, will give
 
 To use `ip-api.com` you just do a `GET` to `http://ip-api.com/json/24.48.0.1?fields=49600` and it will return a JSON string of the form `{"status":"success","lat":-37.8226,"lon":144.932,"timezone":"Australia/Melbourne"}`
 
-Besides your location, ip-api can return the Timezone name for your location which is useful for displaying local time. Unfortunately the [timezone name](https://en.wikipedia.org/wiki/Tz_database) can't be used directly. It first has to be converted into the "posix timezone" specification used internally by the time routines. There is a service to convert it for you at [timezoned.rop.nl](https://github.com/ropg/ezTime#timezonedropnl). This service listens on UDP port 2342 and expects a packet containing a timezone name. It replies with a packet containing `OK <the timezone name> <the posix timezone spec>` you can use the posix timezone spec directly in `setenv("TZ",...)` and `tzset()`
+Besides your location, ip-api can return the Timezone name for your location which is useful for displaying local time. Unfortunately the [timezone name](https://en.wikipedia.org/wiki/Tz_database) can't be used directly. It first has to be converted into the "posix timezone" specification used internally by the time routines. There is a free (libre) service to convert it for you at [timezoned.rop.nl](https://github.com/ropg/ezTime#timezonedropnl). This service listens on UDP port 2342 and expects a packet containing a timezone name. It replies with a packet containing `OK <the timezone name> <the posix timezone spec>` you can use the posix timezone spec directly in `setenv("TZ",...)` and `tzset()`
 
 ## other geolocation providers
 
