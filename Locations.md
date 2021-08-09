@@ -15,3 +15,4 @@ Besides your location, ip-api can return the Timezone name for your location whi
 * [Geonames](http://www.geonames.org/export/web-services.html#timezone) includes timezone names, no cost, registration required
 * [Google](https://developers.google.com/maps/documentation/geolocation/overview) can include timezone names, not free, registration required
   The Google Geolocation API can take a list of visible Wifi access point SSIDs to return a more accurate location. It's not free and requires registration, but the cost is quite low (less than one cent each.)
+* [timezonedb.com](https://timezonedb.com/) convert lat, lon to timezone name (Olson), no cost, registration required
