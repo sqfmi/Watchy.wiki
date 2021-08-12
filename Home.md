@@ -3,3 +3,4 @@ Welcome to the Watchy wiki!
 * [[Timezones, NTP, and time]]
 * [[Alternate Frameworks and Projects]]
 * [[Locations]]
+* [[Fonts, Images, and text]]
