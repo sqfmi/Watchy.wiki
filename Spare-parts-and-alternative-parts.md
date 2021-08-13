@@ -38,3 +38,9 @@ Alternative switches with similar footprints (currently being tested)
 * https://www.mouser.com/ProductDetail/710-436333045822
 * https://www.mouser.com/ProductDetail/710-434351045816
 * https://www.mouser.com/ProductDetail/710-436351045816
+
+### Battery
+
+Ultra-thin Li-Po
+
+* https://www.lipolbattery.com/Ultra-Thin-LiPo-Battery.html
