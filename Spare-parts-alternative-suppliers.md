@@ -18,6 +18,7 @@ For plastic and aluminum case any 24mm quick-release watchband:
 For case-less/naked or minimal case, any NATO style watch band <24-26mm wide:
 
 * https://natostrapco.com/collections/all-watch-straps/26mm
+* https://www.amazon.com/dp/B083VTQ1JF
 
 ### Aluminum Case Screws
 
