@@ -9,6 +9,16 @@ Good Display GDEH0154D67
 * https://www.aliexpress.com/item/33044560386.html
 * https://www.ebay.com/itm/303600325406?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2060353.m2749.l2649
 
+### Watchbands
+
+Plastic and Aluminum Case any 24mm quick-release watchband:
+
+* https://www.amazon.com/dp/B07F23QCX5 
+
+For case-less/naked or minimal case, any NATO style watch band <24-26mm wide:
+
+* https://natostrapco.com/collections/all-watch-straps/26mm
+
 ### Aluminum Case Screws
 
 M2 6MM Hex Socket Screws:
