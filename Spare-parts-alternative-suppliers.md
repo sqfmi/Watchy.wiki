@@ -7,7 +7,7 @@ Good Display GDEH0154D67
 > This is a 1.54 inch e-paper display with 200x200 resolution, SPI interface, and the display is capable to display images with black and white content. Your image holds indefinitely without power – put up your image, then shut down the power. Once these e-paper modules are updated they don't require any power and can actually be disconnected entirely and the content will remain on the display indefinitely. This e-paper display GDEH0154D67 is perfect for low power devices powered by solar or batteries.
 
 * https://www.aliexpress.com/item/33044560386.html (this one is mentioned in official docs)
-* https://www.ebay.com/itm/303600325406?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2060353.m2749.l2649
+* https://www.ebay.com/itm/303600325406
 
 ### Watchbands
 
