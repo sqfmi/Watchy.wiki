@@ -11,7 +11,7 @@ Good Display GDEH0154D67
 
 ### Watchbands
 
-Plastic and Aluminum Case any 24mm quick-release watchband:
+For plastic and Aluminum Case any 24mm quick-release watchband:
 
 * https://www.amazon.com/dp/B07F23QCX5 
 
