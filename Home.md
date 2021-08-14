@@ -4,3 +4,4 @@ Welcome to the Watchy wiki!
 * [[Alternate Frameworks and Projects]]
 * [[Locations]]
 * [[Fonts, Images, and text]]
+* [[Spare parts and alternative parts]]
