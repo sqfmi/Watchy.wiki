@@ -5,3 +5,4 @@ Welcome to the Watchy wiki!
 * [[Locations]]
 * [[Fonts, Images, and text]]
 * [[Spare parts and alternative parts]]
+* [[Screenshots of Watchfaces]]
