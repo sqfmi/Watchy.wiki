@@ -20,7 +20,7 @@ Within your watch face `setup()` function
     ```c
     Serial.begin(115200);
     while (!Serial) {
-      ; // wait for serial port to connect. Needed for native USB port only
+      ; // wait for serial port to connect. Needed for native USB port on Arduino only
       }
     ```
 
